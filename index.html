@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aakash | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <h2>Aakash</h2>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <h1>Hi, I'm Aakash 👋</h1>
+  <p id="typing"></p>
+  <p>📍 India | Open to Work</p>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    Frontend developer skilled in HTML, CSS, JavaScript. 
+    I build responsive, modern, and user-friendly web applications.
+  </p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project-container">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" />
+      <h3>Portfolio Website</h3>
+      <p>Responsive UI with animations</p>
+      <div class="links">
+        <a href="#" target="_blank">Live</a>
+        <a href="#" target="_blank">Code</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" />
+      <h3>Landing Page</h3>
+      <p>Modern UI with JS interaction</p>
+      <div class="links">
+        <a href="#" target="_blank">Live</a>
+        <a href="#" target="_blank">Code</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+
+  <form onsubmit="sendMessage(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Aakash | Built with HTML CSS JS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
